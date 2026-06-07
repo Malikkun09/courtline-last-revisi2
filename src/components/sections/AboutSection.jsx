@@ -2,12 +2,18 @@ import ScrollReveal from '../animations/ScrollReveal';
 import StaggerChildren, { StaggerItem } from '../animations/StaggerChildren';
 
 const BOOKING_URL = 'https://ayo.co.id/v/courtline';
+const LAUNCH_DATE = new Date('2025-10-01');
+
+function getMonthsSinceLaunch() {
+  const now = new Date();
+  return (now.getFullYear() - LAUNCH_DATE.getFullYear()) * 12 + (now.getMonth() - LAUNCH_DATE.getMonth());
+}
 
 const features = [
   { icon: '🎯', title: 'IPF-Certified Courts', desc: 'Lapangan berstandar internasional untuk performa maksimal.' },
-  { icon: '🏢', title: 'Indoor AC', desc: 'Bermain nyaman sepanjang tahun dalam lingkungan ber-AC.' },
-  { icon: '🅿️', title: 'Parkir Tersedia', desc: 'Tersedia area parkir kendaraan roda dua dan roda empat untuk pengunjung.' },
-  { icon: '☕', title: 'Cafe & Lounge', desc: 'Santai sebelum atau setelah bermain di cafe kami.' },
+  { icon: '🏟️', title: 'Cafe & Resto', desc: 'Nikmati pilihan makanan ringan dan minuman segar di area yang nyaman untuk bersantai sebelum maupun sesudah bermain.' },
+  { icon: '🚿', title: 'Shower & Ruang Ganti', desc: 'Fasilitas shower dan ruang ganti yang bersih dan nyaman untuk membantu Anda kembali segar setelah bermain.' },
+  { icon: '🅿️', title: 'Parkir Mobil & Motor', desc: 'Area parkir tersedia untuk kendaraan roda dua dan roda empat, sehingga akses ke venue tetap praktis dan nyaman.' },
 ];
 
 export default function AboutSection() {
@@ -16,7 +22,7 @@ export default function AboutSection() {
       <div className="container-court">
         <div className="grid items-start gap-16 lg:grid-cols-2">
           {/* Image Side */}
-          <ScrollReveal className="relative">
+          <ScrollReveal className="relative overflow-hidden">
             <div className="relative overflow-hidden rounded-3xl">
               <img
                 src="/images/courtline.jpeg"
@@ -25,9 +31,9 @@ export default function AboutSection() {
                 loading="lazy"
               />
             </div>
-            <div className="absolute -bottom-6 -right-6 rounded-2xl border border-white/20 bg-white/80 p-6 shadow-xl backdrop-blur-lg dark:bg-gray-900/80">
-              <p className="font-display text-4xl font-bold text-court-600">2+</p>
-              <p className="text-sm text-gray-600 dark:text-gray-400">Years of Excellence</p>
+            <div className="absolute bottom-4 right-4 rounded-2xl border border-white/20 bg-white/80 px-4 py-3 shadow-xl backdrop-blur-lg dark:bg-gray-900/80">
+              <p className="font-display text-3xl font-bold text-court-600">{getMonthsSinceLaunch()}+</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Month of Excellence</p>
             </div>
           </ScrollReveal>
 

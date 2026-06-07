@@ -16,7 +16,7 @@ const contactInfo = [
       </svg>
     ),
     title: 'Alamat',
-    lines: ['Jalan Nanjung Nomor 2', 'Kecamatan Cimahi Selatan', 'Kota Cimahi, Jawa Barat 40533'],
+    lines: ['Blue Sky Industrial Estate (BSI)', 'Jalan Nanjung Nomor 2', 'Kecamatan Cimahi Selatan', 'Kota Cimahi, Jawa Barat 40533'],
   },
   {
     icon: (
@@ -110,7 +110,7 @@ export default function ContactSection() {
                       🚗
                     </div>
                     <span className="text-gray-600 dark:text-gray-400">
-                      15 menit dari Gerbang Tol Cimahi
+                      5 menit dari gerbang tol Cimahi
                     </span>
                   </li>
                   <li className="flex items-center gap-3 text-sm">
@@ -126,7 +126,7 @@ export default function ContactSection() {
                       🅿️
                     </div>
                     <span className="text-gray-600 dark:text-gray-400">
-                      Parkir luas tersedia
+                      Parkir beneran luas, bukan sempit
                     </span>
                   </li>
                 </ul>

@@ -132,7 +132,7 @@ export default function ReviewsSection() {
               <span className="text-sm text-gray-600 dark:text-gray-400">· 197 Rating · 30 Ulasan</span>
             </div>
             {/* Sub-scores */}
-            <div className="flex items-center gap-2 rounded-full border border-gray-200 bg-white px-4 py-2 text-sm shadow-sm dark:border-gray-700 dark:bg-gray-900">
+            <div className="flex items-center gap-2 flex-wrap rounded-full border border-gray-200 bg-white px-4 py-2 text-sm shadow-sm dark:border-gray-700 dark:bg-gray-900">
               <span className="text-gray-500 dark:text-gray-400">Kebersihan</span>
               <span className="font-semibold text-court-600 dark:text-court-400">4.98</span>
               <span className="text-gray-300 dark:text-gray-600">·</span>

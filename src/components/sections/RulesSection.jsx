@@ -65,6 +65,32 @@ export default function RulesSection() {
                 </StaggerItem>
               ))}
             </StaggerChildren>
+
+            {/* Aturan Bebas Merokok */}
+            <ScrollReveal delay={0.2}>
+              <div className="mt-10">
+                <h3 className="mb-4 font-display text-xl font-bold">Aturan Bebas Merokok</h3>
+                <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+                  <img
+                    src="/images/fasilitas/sarana/aturanmerokok.png"
+                    alt="Aturan Bebas Merokok"
+                    className="w-full object-cover"
+                    loading="lazy"
+                  />
+                  <div className="p-6">
+                    <div className="mb-4 rounded-xl bg-green-50 px-4 py-3 dark:bg-green-900/20">
+                      <h4 className="font-semibold text-green-800 dark:text-green-300">WE ALLOW E-CIGARETTE</h4>
+                    </div>
+                    <div className="rounded-xl bg-red-50 px-4 py-3 dark:bg-red-900/20">
+                      <h4 className="font-semibold text-red-800 dark:text-red-300">BUT, NO SMOKING OF TOBACCO CIGARETTES INSIDE THE FACILITY</h4>
+                    </div>
+                    <p className="mt-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                      Kami memperbolehkan penggunaan rokok elektrik seperti IQOS dan RELX selama tidak mengganggu pemain lain serta tidak menghasilkan asap berlebihan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
           </div>
 
           {/* Kebijakan Pembatalan */}

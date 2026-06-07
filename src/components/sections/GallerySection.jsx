@@ -6,6 +6,27 @@ const BOOKING_URL = 'https://ayo.co.id/v/courtline';
 
 const galleryPhotos = [
   {
+    src: '/images/fasilitas/sarana/courtline.jpg',
+    title: 'courtline',
+    description:
+      'Signage ikonik courtline. tepat di dalam venue, simbol dari venue padel premium yang hadir untuk komunitas Cimahi.',
+    rotate: 1.5,
+  },
+  {
+    src: '/images/fasilitas/sarana/showcase-poster.jpg',
+    title: 'Area Resepsionis',
+    description:
+      'Staf profesional kami siap menyambut dan membantu segala keperluan Anda sejak pertama kali memasuki venue.',
+    rotate: -1,
+  },
+  {
+    src: '/images/fasilitas/sarana/hero-poster.jpg',
+    title: 'Certified Padel Player',
+    description:
+      'Tempa dirimu menjadi pemain padel bersertifikat di lapangan terbaik Cimahi, bergabunglah bersama komunitas kami.',
+    rotate: 1.5,
+  },
+  {
     src: '/images/fasilitas/sarana/lapanganpadelvibora.jpg',
     title: 'Vibora Court',
     description:
@@ -27,18 +48,25 @@ const galleryPhotos = [
     rotate: -1,
   },
   {
-    src: '/images/fasilitas/sarana/hero-poster.jpg',
-    title: 'Certified Padel Player',
-    description:
-      'Tempa dirimu menjadi pemain padel bersertifikat di lapangan terbaik Cimuli bergabunglah bersama komunitas kami.',
-    rotate: 1.5,
-  },
-  {
     src: '/images/fasilitas/sarana/tempatnonton-otherside.jpg',
     title: 'Tribun Penonton',
     description:
       'Area tribun bertingkat yang nyaman, dirancang agar penonton dapat menikmati setiap aksi permainan dari sudut terbaik.',
     rotate: -1,
+  },
+  {
+    src: '/images/fasilitas/sarana/saranamenjualmakanan.jpg',
+    title: 'Cafe',
+    description:
+      'Isi ulang energi di area cafe kami. Tersedia berbagai pilihan makanan ringan dan minuman segar setelah bermain.',
+    rotate: 1,
+  },
+  {
+    src: '/images/fasilitas/sarana/halaman%20belakang.png',
+    title: 'Halaman Belakang',
+    description:
+      'Area outdoor asri dengan meja santai, kursi, dan taman hijau alami, spot sempurna untuk bersantai sebelum atau setelah bermain.',
+    rotate: -1.5,
   },
   {
     src: '/images/fasilitas/toilet/fasilitastoilet.jpg',
@@ -55,27 +83,6 @@ const galleryPhotos = [
     rotate: -1.5,
   },
   {
-    src: '/images/fasilitas/sarana/saranamenjualmakanan.jpg',
-    title: 'Cafe & Resto',
-    description:
-      'Isi ulang energi di area cafe kami. Tersedia berbagai pilihan makanan ringan dan minuman segar setelah bermain.',
-    rotate: 1,
-  },
-  {
-    src: '/images/fasilitas/sarana/halaman%20belakang.png',
-    title: 'Halaman Belakang',
-    description:
-      'Area outdoor asri dengan meja santai, kursi, dan taman hijau alami, spot sempurna untuk bersantai sebelum atau setelah bermain.',
-    rotate: -1.5,
-  },
-  {
-    src: '/images/fasilitas/sarana/fasilitassholat.jpg',
-    title: 'Musholla',
-    description:
-      'Ruang sholat yang bersih, tenang, dan nyaman tersedia untuk para pemain dan pengunjung yang ingin beribadah.',
-    rotate: -2.5,
-  },
-  {
     src: '/images/fasilitas/toilet/tempatsantaiditoilet.jpg',
     title: 'Ruang Ganti',
     description:
@@ -83,25 +90,18 @@ const galleryPhotos = [
     rotate: 2.5,
   },
   {
-    src: '/images/fasilitas/sarana/showcase-poster.jpg',
-    title: 'Area Resepsionis',
-    description:
-      'Staf profesional kami siap menyambut dan membantu segala keperluan Anda sejak pertama kali memasuki venue.',
-    rotate: -1,
-  },
-  {
-    src: '/images/fasilitas/sarana/courtline.jpg',
-    title: 'Identitas Courtline',
-    description:
-      'Signage ikonik courtline. tepat di dalam venue, simbol dari venue padel premium yang hadir untuk komunitas Cimuli.',
-    rotate: 1.5,
-  },
-  {
     src: '/images/fasilitas/toilet/tempatuntuk.jpg',
     title: 'Area Vanity',
     description:
       'Area wastafel premium dengan countertop marmer, cermin LED, dan hair dryer tersedia, tampil prima setelah bermain.',
     rotate: -2,
+  },
+  {
+    src: '/images/fasilitas/sarana/fasilitassholat.jpg',
+    title: 'Musholla',
+    description:
+      'Ruang sholat yang bersih, tenang, dan nyaman tersedia untuk para pemain dan pengunjung yang ingin beribadah.',
+    rotate: -2.5,
   },
 ];
 
@@ -131,7 +131,7 @@ export default function GallerySection() {
         </ScrollReveal>
 
         {/* Stacked Polaroid Grid */}
-        <div className="mt-14 columns-1 gap-6 sm:columns-2 lg:columns-3">
+        <div className="mt-14 columns-1 gap-6 sm:columns-2 lg:columns-3 overflow-hidden">
           {galleryPhotos.map((photo, i) => (
             <motion.div
               key={i}

@@ -6,37 +6,15 @@ const BOOKING_URL = 'https://ayo.co.id/v/courtline';
 
 const allFacilities = [
   {
-    id: 'cafe',
-    category: 'Amenities',
+    id: 'indoor',
+    category: 'Sports',
     icon: (
       <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
       </svg>
     ),
-    title: 'Cafe & Resto',
-    desc: 'Nikmati pilihan makanan ringan dan minuman segar di area Cafe & Resto yang nyaman. Tempat ideal untuk bersantai, mengisi energi, dan menikmati suasana Courtline sebelum maupun setelah bermain.',
-  },
-  {
-    id: 'shower',
-    category: 'Amenities',
-    icon: (
-      <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" />
-      </svg>
-    ),
-    title: 'Shower & Changing Room',
-    desc: 'Fasilitas shower dan ruang ganti yang bersih, nyaman, dan terawat untuk membantu Anda kembali segar setelah sesi permainan.',
-  },
-  {
-    id: 'parking',
-    category: 'Comfort',
-    icon: (
-      <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
-      </svg>
-    ),
-    title: 'Parking Area',
-    desc: 'Area parkir yang mudah diakses untuk kendaraan roda dua maupun roda empat, memberikan kenyamanan sejak Anda tiba di venue.',
+    title: 'Indoor Venue',
+    desc: 'Nikmati pengalaman bermain padel di venue indoor yang modern dan nyaman, dirancang untuk mendukung aktivitas olahraga dan interaksi komunitas sepanjang hari.',
   },
   {
     id: 'spectator',
@@ -50,15 +28,26 @@ const allFacilities = [
     desc: 'Area penonton yang nyaman untuk menikmati jalannya pertandingan dan mendukung teman, keluarga, maupun komunitas dengan pengalaman menonton yang menyenangkan.',
   },
   {
-    id: 'indoor',
-    category: 'Sports',
+    id: 'cafe',
+    category: 'Amenities',
     icon: (
       <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
       </svg>
     ),
-    title: 'Indoor Venue',
-    desc: 'Nikmati pengalaman bermain padel di venue indoor yang modern dan nyaman, dirancang untuk mendukung aktivitas olahraga dan interaksi komunitas sepanjang hari.',
+    title: 'Cafe',
+    desc: 'Nikmati pilihan makanan ringan dan minuman segar di area Cafe yang nyaman. Tempat ideal untuk bersantai, mengisi energi, dan menikmati suasana Courtline sebelum maupun setelah bermain.',
+  },
+  {
+    id: 'shower',
+    category: 'Amenities',
+    icon: (
+      <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" />
+      </svg>
+    ),
+    title: 'Shower & Changing Room',
+    desc: 'Fasilitas shower dan ruang ganti yang bersih, nyaman, dan terawat untuk membantu Anda kembali segar setelah sesi permainan.',
   },
   {
     id: 'musholla',
@@ -70,6 +59,17 @@ const allFacilities = [
     ),
     title: 'Musholla',
     desc: 'Tempat ibadah yang bersih dan nyaman tersedia di dalam venue untuk mendukung kebutuhan beribadah para pengunjung.',
+  },
+  {
+    id: 'parking',
+    category: 'Comfort',
+    icon: (
+      <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+      </svg>
+    ),
+    title: 'Parkir Area',
+    desc: 'Area parkir yang mudah diakses untuk kendaraan roda dua maupun roda empat, memberikan kenyamanan sejak Anda tiba di venue.',
   },
 ];
 

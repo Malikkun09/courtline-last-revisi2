@@ -5,5 +5,4 @@ server/courtline.db
 *.local
 
 # Excluded from repo
-.ai/
 .commandcode/
