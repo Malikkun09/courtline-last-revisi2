@@ -1,0 +1,9 @@
+node_modules
+dist
+server/courtline.db
+.env
+*.local
+
+# Excluded from repo
+.ai/
+.commandcode/

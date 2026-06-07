@@ -1,0 +1,85 @@
+import ScrollReveal from '../animations/ScrollReveal';
+import StaggerChildren, { StaggerItem } from '../animations/StaggerChildren';
+
+const BOOKING_URL = 'https://ayo.co.id/v/courtline';
+
+const features = [
+  { icon: '🎯', title: 'IPF-Certified Courts', desc: 'Lapangan berstandar internasional untuk performa maksimal.' },
+  { icon: '🏢', title: 'Indoor AC', desc: 'Bermain nyaman sepanjang tahun dalam lingkungan ber-AC.' },
+  { icon: '🅿️', title: 'Parkir Tersedia', desc: 'Tersedia area parkir kendaraan roda dua dan roda empat untuk pengunjung.' },
+  { icon: '☕', title: 'Cafe & Lounge', desc: 'Santai sebelum atau setelah bermain di cafe kami.' },
+];
+
+export default function AboutSection() {
+  return (
+    <section id="about" className="py-24 sm:py-32">
+      <div className="container-court">
+        <div className="grid items-start gap-16 lg:grid-cols-2">
+          {/* Image Side */}
+          <ScrollReveal className="relative">
+            <div className="relative overflow-hidden rounded-3xl">
+              <img
+                src="/images/courtline.jpeg"
+                alt="Courtline Venue"
+                className="aspect-video w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="absolute -bottom-6 -right-6 rounded-2xl border border-white/20 bg-white/80 p-6 shadow-xl backdrop-blur-lg dark:bg-gray-900/80">
+              <p className="font-display text-4xl font-bold text-court-600">2+</p>
+              <p className="text-sm text-gray-600 dark:text-gray-400">Years of Excellence</p>
+            </div>
+          </ScrollReveal>
+
+          {/* Content Side */}
+          <div>
+            <ScrollReveal>
+              <span className="mb-4 inline-block rounded-full bg-court-50 px-4 py-1.5 text-xs font-semibold tracking-wider text-court-700 dark:bg-court-900/50 dark:text-court-400">
+                TENTANG COURTLINE
+              </span>
+              <h2 className="section-title">Rumah bagi Pecinta Padel</h2>
+              <p className="text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                Courtline adalah destinasi padel indoor premium yang dibangun untuk pemain yang menghargai kenyamanan, kualitas, dan komunitas. Kami menciptakan ruang modern di mana setiap pertandingan terasa seru, setiap kunjungan terasa hangat, dan setiap pemain menikmati pengalaman olahraga premium.
+              </p>
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.2}>
+              <div className="mt-8 rounded-2xl border-l-4 border-court-500 bg-court-50/50 p-6 dark:bg-court-950/20">
+                <p className="text-lg italic text-gray-700 dark:text-gray-300">
+                  &ldquo;Courtline hadir sebagai destinasi padel modern yang menggabungkan kualitas lapangan berstandar internasional dengan area komunal yang nyaman dan berkelas, menciptakan pengalaman bermain yang menyenangkan bagi setiap pengunjung.&rdquo;
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.3}>
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8">
+                Book Your Session
+                <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </a>
+            </ScrollReveal>
+          </div>
+        </div>
+
+        {/* Feature Cards */}
+        <div className="mt-24">
+          <ScrollReveal>
+            <h3 className="mb-10 text-center font-display text-2xl font-bold sm:text-3xl">
+              Mengapa Memilih Courtline
+            </h3>
+          </ScrollReveal>
+          <StaggerChildren className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {features.map((f) => (
+              <StaggerItem key={f.title}>
+                <div className="card-court group text-center">
+                  <div className="mb-4 text-4xl transition-transform group-hover:scale-110">{f.icon}</div>
+                  <h4 className="mb-2 font-display text-lg font-semibold">{f.title}</h4>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">{f.desc}</p>
+                </div>
+              </StaggerItem>
+            ))}
+          </StaggerChildren>
+        </div>
+      </div>
+    </section>
+  );
+}
